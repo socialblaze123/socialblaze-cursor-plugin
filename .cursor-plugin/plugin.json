@@ -1,0 +1,19 @@
+{
+  "name": "socialblaze",
+  "version": "1.0.0",
+  "description": "Turn release notes into social media drafts, check the publishing calendar, and review posts before scheduling them to your SocialBlaze accounts.",
+  "author": {
+    "name": "SocialBlaze"
+  },
+  "homepage": "https://socialblaze.ai/cursor-social-media-integration/",
+  "keywords": [
+    "social-media",
+    "release-notes",
+    "scheduling",
+    "publishing",
+    "mcp"
+  ],
+  "logo": "socialblaze-logo-512.png",
+  "mcpServers": "mcp.json",
+  "repository": "https://github.com/socialblaze123/socialblaze-cursor-plugin"
+}
