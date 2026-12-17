@@ -2,6 +2,14 @@
 
 Turn a public changelog entry into a social post, check what is already on the calendar and save a draft where your team can review it. When you are ready to post or schedule, choose the destinations and confirm in SocialBlaze.
 
+## Plan posts by network
+
+Use the social media calendar to check Instagram, Facebook, LinkedIn, Threads, TikTok, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, Tumblr, WordPress and Telegram. Only the accounts you authorize are visible. Post types, media requirements and analytics vary by network.
+
+- **Check for a clash** — “Show next week’s LinkedIn and Instagram schedule. Which days are empty? Don’t change anything.”
+- **Adapt a launch** — “Write a LinkedIn post for developers and a short Facebook post for customers from this public changelog. Preview both before saving.”
+- **Review results** — “Which of my recent posts received the most engagement? Show the date range and flag any missing metrics.”
+
 ## Connect your accounts
 
 1. Sign in to a [SocialBlaze workspace](https://socialblaze.ai/) where you can create posts. Connect at least one social profile.
