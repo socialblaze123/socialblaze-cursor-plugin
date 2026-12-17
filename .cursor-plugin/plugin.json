@@ -1,7 +1,7 @@
 {
   "name": "socialblaze",
-  "version": "1.0.0",
-  "description": "Turn release notes into social media drafts, check the publishing calendar, and review posts before scheduling them to your SocialBlaze accounts.",
+  "version": "1.0.1",
+  "description": "Draft and schedule social media posts from release notes. Preview LinkedIn, Instagram and Facebook posts, check the publishing calendar and review each destination before publishing with SocialBlaze.",
   "author": {
     "name": "SocialBlaze"
   },
@@ -11,7 +11,21 @@
     "release-notes",
     "scheduling",
     "publishing",
-    "mcp"
+    "mcp",
+    "content-calendar",
+    "linkedin",
+    "instagram",
+    "facebook",
+    "threads",
+    "youtube",
+    "tiktok",
+    "pinterest",
+    "bluesky",
+    "mastodon",
+    "google-business-profile",
+    "tumblr",
+    "wordpress",
+    "telegram"
   ],
   "logo": "socialblaze-logo-512.png",
   "mcpServers": "mcp.json",
